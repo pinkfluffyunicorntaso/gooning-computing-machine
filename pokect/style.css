@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f4f4;
+
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+header {
+    background: #cc0000;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+    border-bottom: 5px solid black;
+}
+
+header h1 {
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    padding: 30px 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.poki{
+    display: flex;
+    gap: 15px;
+}
+
+.poki input {
+    width: 250px;
+    padding: 10px;
+
+    border: 3px solid black;
+    font-size: 16px;
+}
+
+form button {
+    padding: 10px 25px;
+
+    border: 3px solid black;
+    background: #ffcc00;
+
+    font-weight: bold;
+}
+
+
+.fight {
+    height: 350px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 5px solid black;
+    background: white;
+
+    padding: 20px;
+}
+
+
+#fight {
+    padding: 20px 35px;
+
+    border: 4px solid black;
+    background: #cc0000;
+    color: white;
+
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+
+.winner {
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
